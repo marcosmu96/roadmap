@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GYMAR Membership</title>
+
+<style>
+:root {
+    --blue: #2f7cff;
+    --blue-dark: #1d63df;
+    --bg: #0f172a;
+    --card: #1e293b;
+    --text: #f1f5f9;
+    --muted: #94a3b8;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #0f172a, #020617);
+    color: var(--text);
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hero img {
+    width: 220px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    font-weight: 700;
+}
+
+.hero p {
+    color: var(--muted);
+    margin-top: 10px;
+    font-size: 18px;
+}
+
+/* SECTIONS */
+.section {
+    padding: 60px 10%;
+}
+
+.section h2 {
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.section p {
+    color: var(--muted);
+    line-height: 1.6;
+}
+
+.list {
+    margin: 20px 0 0 20px;
+    color: var(--muted);
+    line-height: 1.7;
+}
+
+.list li {
+    margin-bottom: 10px;
+}
+
+/* CARDS */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.card {
+    background: var(--card);
+    padding: 20px;
+    border-radius: 12px;
+    transition: 0.3s;
+    border: 1px solid rgba(255,255,255,0.05);
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border: 1px solid var(--blue);
+}
+
+.card h3 {
+    margin-bottom: 10px;
+    color: var(--blue);
+}
+
+/* CTA */
+.cta {
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.cta h2 {
+    font-size: 32px;
+}
+
+.cta button {
+    margin-top: 20px;
+    padding: 12px 30px;
+    border: none;
+    background: var(--blue);
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.cta button:hover {
+    background: var(--blue-dark);
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<div class="hero">
+    <img src="Gymar.png" alt="GYMAR Logo">
+    <h1>GYMAR Membership</h1>
+    <p>El sistema operativo del negocio deportivo</p>
+</div>
+
+<!-- VISIÓN GENERAL -->
+<div class="section">
+    <h2>Visión General</h2>
+    <p>
+        GYMAR no tiene que ser solamente una app para reservar. Debe construirse sobre cinco pilares:
+        Producto, Operación, Marketing y crecimiento, Posicionamiento de marca e Inversión y escalabilidad.
+        La idea es que cada socio pueda ver qué hay que construir, en qué orden, qué prioridad tiene,
+        y cuánto tiempo cree que lleva cada bloque.
+    </p>
+</div>
+
+<!-- PILARES -->
+<div class="section">
+    <h2>Pilares del Proyecto</h2>
+    <div class="grid">
+        <div class="card"><h3>Producto</h3><p>Experiencia clara y reservación sin fricción.</p></div>
+        <div class="card"><h3>Operación</h3><p>Control interno para que GYMAR funcione y escale.</p></div>
+        <div class="card"><h3>Marketing</h3><p>Adquisición, crecimiento y retención real.</p></div>
+        <div class="card"><h3>Marca</h3><p>Posicionamiento premium accesible y confiable.</p></div>
+        <div class="card"><h3>Inversión</h3><p>Modelo sólido para atraer capital y escalar.</p></div>
+    </div>
+</div>
+
+<!-- BLOQUES PRINCIPALES -->
+<div class="section">
+    <h2>Bloques Principales del Proyecto</h2>
+    <div class="grid">
+        <div class="card"><h3>Producto Usuario</h3><p>Todo lo que ve el usuario que compra la membresía.</p></div>
+        <div class="card"><h3>Producto Administrador</h3><p>Herramientas para negocios: gimnasios, canchas y profesores.</p></div>
+        <div class="card"><h3>Operación Interna GYMAR</h3><p>Control empresarial centralizado para operar y escalar.</p></div>
+        <div class="card"><h3>Marketing y Crecimiento</h3><p>Adquisición, lanzamiento y retención de usuarios.</p></div>
+        <div class="card"><h3>Posicionamiento de Marca</h3><p>Cómo se percibe GYMAR y qué comunica.</p></div>
+        <div class="card"><h3>Inversión e Inversores</h3><p>Material y etapas para financiar el crecimiento.</p></div>
+    </div>
+</div>
+
+<!-- ROADMAP -->
+<div class="section">
+    <h2>Fases del Proyecto</h2>
+    <div class="grid">
+        <div class="card">
+            <h3>FASE 1 — CIERRE DE BASE DEL PRODUCTO</h3>
+            <p><strong>Prioridad máxima:</strong></p>
+            <ul class="list">
+                <li>experiencia usuario</li>
+                <li>reservas</li>
+                <li>admins</li>
+                <li>check-in</li>
+                <li>base operativa</li>
+            </ul>
+            <p><strong>Entregables:</strong></p>
+            <ul class="list">
+                <li>módulo usuario usable</li>
+                <li>admin gym usable</li>
+                <li>admin canchas usable</li>
+                <li>admin teacher usable</li>
+                <li>flujo completo de reserva a asistencia</li>
+            </ul>
+        </div>
+        <div class="card">
+            <h3>FASE 2 — OPERACIÓN Y MONETIZACIÓN</h3>
+            <ul class="list">
+                <li>sistema de puntos</li>
+                <li>pagos</li>
+                <li>liquidaciones</li>
+                <li>estados de reserva</li>
+                <li>panel maestro GYMAR</li>
+                <li>reportes</li>
+            </ul>
+            <p><strong>Entregables:</strong></p>
+            <ul class="list">
+                <li>negocio ya operable</li>
+                <li>control real de dinero y uso</li>
+            </ul>
+        </div>
+        <div class="card">
+            <h3>FASE 3 — MARKETING Y MARCA</h3>
+            <ul class="list">
+                <li>identidad final</li>
+                <li>redes</li>
+                <li>contenido</li>
+                <li>landing comercial</li>
+                <li>campañas</li>
+                <li>brochure</li>
+                <li>narrativa de marca</li>
+            </ul>
+            <p><strong>Entregables:</strong></p>
+            <ul class="list">
+                <li>marca consistente</li>
+                <li>captación inicial</li>
+                <li>presencia profesional</li>
+            </ul>
+        </div>
+        <div class="card">
+            <h3>FASE 4 — VALIDACIÓN DE MERCADO</h3>
+            <ul class="list">
+                <li>primeros complejos activos</li>
+                <li>primeros usuarios</li>
+                <li>primeras métricas</li>
+                <li>primeros testimonios</li>
+                <li>optimización del producto</li>
+            </ul>
+            <p><strong>Entregables:</strong></p>
+            <ul class="list">
+                <li>validación comercial real</li>
+                <li>aprendizaje de mercado</li>
+            </ul>
+        </div>
+        <div class="card">
+            <h3>FASE 5 — PREPARACIÓN PARA INVERSIÓN</h3>
+            <ul class="list">
+                <li>pitch</li>
+                <li>brochure inversor</li>
+                <li>demo cerrada</li>
+                <li>costos</li>
+                <li>estructura societaria</li>
+                <li>estrategia de uso del capital</li>
+            </ul>
+            <p><strong>Entregables:</strong></p>
+            <ul class="list">
+                <li>proyecto listo para sentarse con inversores</li>
+            </ul>
+        </div>
+        <div class="card">
+            <h3>FASE 6 — ESCALADO</h3>
+            <ul class="list">
+                <li>ads más fuertes</li>
+                <li>alianzas</li>
+                <li>referidos</li>
+                <li>expansión por zonas</li>
+                <li>mejoras con IA</li>
+                <li>más automatización</li>
+            </ul>
+            <p><strong>Entregables:</strong></p>
+            <ul class="list">
+                <li>crecimiento sostenible</li>
+                <li>marca consolidada</li>
+                <li>operación escalable</li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+<!-- PRODUCTO USUARIO -->
+<div class="section">
+    <h2>Producto Usuario</h2>
+    <p>Es todo lo que ve y usa la persona que compra la membresía GYMAR.</p>
+    <ul class="list">
+        <li>Landing principal</li>
+        <li>Registro e inicio de sesión</li>
+        <li>Compra de membresía o puntos</li>
+        <li>Buscador “qué / dónde / cuándo”</li>
+        <li>Reservas de actividades</li>
+        <li>Reservas de canchas</li>
+        <li>Reservas de profesores</li>
+        <li>Perfil del usuario</li>
+        <li>Mis reservas</li>
+        <li>Historial</li>
+        <li>Cancelaciones y reprogramaciones</li>
+        <li>Notificaciones</li>
+        <li>Experiencia mobile</li>
+    </ul>
+    <p><strong>Objetivo:</strong> que cualquier usuario pueda entender GYMAR en segundos y reservar sin fricción.</p>
+</div>
+
+<!-- PRODUCTO ADMINISTRADOR -->
+<div class="section">
+    <h2>Producto Administrador</h2>
+    <p>Es todo lo que usan los negocios que trabajan con GYMAR.</p>
+    <div class="grid">
+        <div class="card">
+            <h3>Admin Gym</h3>
+            <ul class="list">
+                <li>Gestión de clases</li>
+                <li>Cupos</li>
+                <li>Agenda</li>
+                <li>Check-in</li>
+                <li>Profesores</li>
+                <li>Alumnos</li>
+                <li>Métricas</li>
+                <li>Ingresos</li>
+            </ul>
+        </div>
+        <div class="card">
+            <h3>Admin Canchas</h3>
+            <ul class="list">
+                <li>Turnero</li>
+                <li>Disponibilidad</li>
+                <li>Reservas manuales</li>
+                <li>Check-in</li>
+                <li>Ocupación</li>
+                <li>Estadísticas</li>
+                <li>Ingresos</li>
+            </ul>
+        </div>
+        <div class="card">
+            <h3>Admin Teacher</h3>
+            <ul class="list">
+                <li>Agenda personal</li>
+                <li>Servicios</li>
+                <li>Horarios</li>
+                <li>Reservas</li>
+                <li>Check-in</li>
+                <li>Alumnos</li>
+                <li>Estadísticas</li>
+                <li>Ingresos</li>
+            </ul>
+        </div>
+    </div>
+    <p><strong>Objetivo:</strong> que cada tipo de administrador sienta que GYMAR realmente le ordena el negocio.</p>
+</div>
+
+<!-- OPERACIÓN INTERNA -->
+<div class="section">
+    <h2>Operación Interna GYMAR</h2>
+    <p>Es la parte que ustedes usan como empresa para controlar todo.</p>
+    <ul class="list">
+        <li>Panel maestro GYMAR</li>
+        <li>Alta y baja de complejos</li>
+        <li>Aprobación de profesores</li>
+        <li>Control de reservas</li>
+        <li>Control de pagos</li>
+        <li>Liquidaciones</li>
+        <li>Soporte</li>
+        <li>Métricas generales</li>
+        <li>Incidencias</li>
+        <li>Promociones globales</li>
+        <li>Performance por sede, profesor o actividad</li>
+    </ul>
+    <p><strong>Objetivo:</strong> que GYMAR pueda operar y escalar sin volverse un caos.</p>
+</div>
+
+<!-- MARKETING -->
+<div class="section">
+    <h2>Marketing y Crecimiento</h2>
+    <p>Este bloque hay que sumarlo sí o sí, porque una app sin adquisición no vale nada.</p>
+    <div class="grid">
+        <div class="card">
+            <h3>Marketing de lanzamiento</h3>
+            <ul class="list">
+                <li>Definición de propuesta de valor</li>
+                <li>Mensaje central de GYMAR</li>
+                <li>Narrativa del problema que resuelve</li>
+                <li>Armado de redes sociales</li>
+                <li>Contenido inicial</li>
+                <li>Landing de captación</li>
+                <li>Formulario para lista de espera o leads</li>
+                <li>Piezas visuales de presentación</li>
+            </ul>
+        </div>
+        <div class="card">
+            <h3>Adquisición de usuarios</h3>
+            <ul class="list">
+                <li>Instagram</li>
+                <li>TikTok</li>
+                <li>Facebook Ads</li>
+                <li>Google Ads</li>
+                <li>Influencers locales</li>
+                <li>Alianzas con gimnasios y complejos</li>
+                <li>Referidos</li>
+                <li>Promociones de lanzamiento</li>
+            </ul>
+        </div>
+        <div class="card">
+            <h3>Retención</h3>
+            <ul class="list">
+                <li>Recordatorios</li>
+                <li>Promociones</li>
+                <li>Beneficios por uso frecuente</li>
+                <li>Puntos y recompensas</li>
+                <li>Recomendaciones personalizadas</li>
+                <li>Campañas por mail o WhatsApp</li>
+                <li>Notificaciones push</li>
+            </ul>
+        </div>
+        <div class="card">
+            <h3>Embudo y campañas</h3>
+            <ul class="list">
+                <li>Estrategia de contenidos</li>
+                <li>Calendario de publicaciones</li>
+                <li>Pauta publicitaria</li>
+                <li>Embudo de conversión</li>
+                <li>Creatividades</li>
+                <li>Campañas para usuarios</li>
+                <li>Campañas para complejos/profesores</li>
+            </ul>
+        </div>
+    </div>
+    <p><strong>Preguntas clave:</strong> ¿Qué vendemos exactamente? ¿Qué dolor resolvemos? ¿Por qué usar GYMAR y no WhatsApp? ¿Por qué un gimnasio o profesor se sumaría?</p>
+    <p><strong>Objetivo:</strong> tener un sistema para traer usuarios y también negocios aliados.</p>
+</div>
+
+<!-- POSICIONAMIENTO -->
+<div class="section">
+    <h2>Posicionamiento de Marca</h2>
+    <p>Este bloque define cómo quiere ser percibido GYMAR.</p>
+    <div class="grid">
+        <div class="card">
+            <h3>Identidad de marca</h3>
+            <ul class="list">
+                <li>Qué es GYMAR</li>
+                <li>Para quién es</li>
+                <li>Qué tono tiene</li>
+                <li>Qué imagen transmite</li>
+                <li>Qué lo diferencia</li>
+            </ul>
+        </div>
+        <div class="card">
+            <h3>Percepción</h3>
+            <ul class="list">
+                <li>Premium accesible</li>
+                <li>Moderno</li>
+                <li>Tecnológico</li>
+                <li>Práctico</li>
+                <li>Masivo y profesional</li>
+            </ul>
+        </div>
+        <div class="card">
+            <h3>Construcción de autoridad</h3>
+            <ul class="list">
+                <li>Casos reales</li>
+                <li>Testimonios</li>
+                <li>Primeras alianzas visibles</li>
+                <li>Presencia profesional en redes</li>
+                <li>Brochure institucional y pitch deck</li>
+                <li>Demo del sistema y branding consistente</li>
+            </ul>
+        </div>
+    </div>
+    <p><strong>Mensaje clave:</strong> no vendés “turnos”. Vendés acceso, comodidad, orden, variedad, experiencia, comunidad y optimización del tiempo.</p>
+    <p><strong>Objetivo:</strong> que cuando alguien vea GYMAR piense “esto es serio”.</p>
+</div>
+
+<!-- INVERSIÓN -->
+<div class="section">
+    <h2>Inversión e Inversores</h2>
+    <p>Esto también es un bloque aparte, porque no se habla igual que producto o marketing.</p>
+    <div class="grid">
+        <div class="card">
+            <h3>Preparación para inversión</h3>
+            <ul class="list">
+                <li>Visión de negocio</li>
+                <li>Modelo de ingresos</li>
+                <li>Costos y proyecciones</li>
+                <li>Roadmap claro</li>
+                <li>Equipo fundador</li>
+                <li>Participación societaria</li>
+                <li>Uso del capital</li>
+                <li>Estado real del producto</li>
+            </ul>
+        </div>
+        <div class="card">
+            <h3>Material para inversores</h3>
+            <ul class="list">
+                <li>Brochure institucional</li>
+                <li>Pitch deck</li>
+                <li>Demo funcional</li>
+                <li>Roadmap por etapas</li>
+                <li>Estimación de costos</li>
+                <li>Destino del dinero</li>
+                <li>Cuánto piden y por qué porcentaje</li>
+                <li>Hitos que permitirá alcanzar la inversión</li>
+            </ul>
+        </div>
+        <div class="card">
+            <h3>Etapas de inversión</h3>
+            <ul class="list">
+                <li>Etapa 1 — Capital semilla propio: desarrollo inicial, validación, imagen de marca y primeras alianzas</li>
+                <li>Etapa 2 — Inversor ángel: marketing, legal/contable, mejoras técnicas, primeras contrataciones y lanzamiento fuerte</li>
+                <li>Etapa 3 — Escalado: expansión geográfica, equipo comercial, performance marketing, app mobile más robusta y automatización operativa</li>
+            </ul>
+        </div>
+    </div>
+    <p><strong>Objetivo:</strong> presentar un proyecto sólido que convenza a inversores de equipo, ejecución, mercado, modelo y escala.</p>
+</div>
+
+<!-- KPI -->
+<div class="section">
+    <h2>KPI's Clave</h2>
+    <p>Medir el progreso y priorizar con datos desde el primer día.</p>
+    <div class="grid">
+        <div class="card"><h3>Producto Usuario</h3><p>Usuarios activos, tasa de conversión, tiempo hasta la reserva y satisfacción móvil.</p></div>
+        <div class="card"><h3>Operación</h3><p>Ocupación, reservas gestionadas, tiempos de check-in, ingresos y eficiencia por sede.</p></div>
+        <div class="card"><h3>Marketing e Inversión</h3><p>CAC, LTV, tasa de retención, churn, leads captados y costo por lead.</p></div>
+    </div>
+    <p><strong>Objetivo:</strong> tener métricas claras que guíen decisiones de producto, marketing y financiación.</p>
+</div>
+
+</body>
+</html>
